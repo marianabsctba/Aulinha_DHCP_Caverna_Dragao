@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Caverna do DHCP | Be Safe Academy</title>
+<link rel="preload" href="assets/css/style.css" as="style">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<audio id="bgAudio" loop preload="auto"><source src="assets/audio/trilha-caverna.mp3" type="audio/mpeg"></audio>
+<div class="audioDock" aria-label="controle da música"><button id="musicPlay" type="button">▶</button><button id="musicDown" type="button">−</button><span class="volLabel" id="volLabel">40%</span><button id="musicUp" type="button">+</button><button id="musicMute" type="button">🔇</button></div>
+<div class="wrap">
+  <section class="top">
+    <div class="brand">
+      <div class="logo">Dungeons<br>&amp; Dragons</div>
+      <h1>A Caverna do DHCP</h1>
+      <p>Uma aulinha técnica do básico ao avançado, com explicação antes da prática e terminal funcional depois. Aqui não tem quiz: para avançar, precisa executar todos os comandos da fase.</p>
+      <div class="chars">
+        <div class="char"><img loading="lazy" src="assets/images/asset-01.png" alt="Mestre dos Magos"><b>Mestre dos Magos</b></div>
+        <div class="char"><img loading="lazy" src="assets/images/asset-02.png" alt="Eric"><b>Eric</b></div>
+        <div class="char"><img loading="lazy" class="diana" src="assets/images/asset-03.png" alt="Diana"><b>Diana</b></div>
+        <div class="char"><img loading="lazy" src="assets/images/asset-04.png" alt="Hank"><b>Hank</b></div>
+        <div class="char"><img loading="lazy" src="assets/images/asset-05.png" alt="Sheila"><b>Sheila</b></div>
+        <div class="char"><img loading="lazy" src="assets/images/asset-06.png" alt="Presto"><b>Presto</b></div>
+      </div>
+    </div>
+  </section>
+  <main class="main">
+    <aside class="side">
+      <h2>Fases bloqueadas</h2>
+      <div class="steps" id="stepList"></div>
+      <div class="progressBox"><b>Progresso</b><div id="progressText">0%</div><div class="bar"><span id="progressBar"></span></div></div>
+    </aside>
+    <section class="lessonCard" id="lesson"></section>
+  </main>
+</div>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
